@@ -310,7 +310,7 @@ So they still sum up to the (positive) green area on the right, and we're okay.
     so long as we are accounting for _signed_ areas.],
 ) <fig-wedge-distrib2>
 
-== $star.filled$ The cross products is $Lam^2 RR^3$ in disguise
+== $star.filled$ The cross product is $Lam^2 RR^3$ in disguise
 
 You may have seen something before called the "cross product" in $RR^3$
 (if not, just skip this section).
